@@ -1,0 +1,20 @@
+[
+  {
+    "nombre": "Juan sebastian numpaque cabezas",
+    "cedula": "1049654474",
+    "servicio": "Odontología",
+    "tipo": "Ortodoncia",
+    "fecha": "2025-08-24",
+    "hora": "14:30",
+    "estado": "❌ Cancelada"
+  },
+  {
+    "nombre": "Juan sebastian numpaque cabezas",
+    "cedula": "1049654474",
+    "area": "Odontología",
+    "servicio": "Consulta primera vez",
+    "fecha": "2025-08-26",
+    "hora": "15:30",
+    "estado": "confirmada"
+  }
+]

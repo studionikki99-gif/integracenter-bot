@@ -1,0 +1,5 @@
+[2025-08-17T00:21:31.687Z] QR generado para conexión
+[2025-08-17T00:21:45.923Z] Bot iniciado
+[2025-08-17T00:23:01.914Z] QR generado para conexión
+[2025-08-17T00:23:08.806Z] Bot iniciado
+[2025-08-17T00:32:25.768Z] QR generado para conexión

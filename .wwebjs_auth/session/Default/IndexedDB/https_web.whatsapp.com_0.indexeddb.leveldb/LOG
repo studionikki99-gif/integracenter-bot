@@ -1,0 +1,15 @@
+2025/08/16-21:52:35.450 10b8 Reusing MANIFEST C:\Users\NOz\Desktop\integracenter-bot\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/16-21:52:35.451 10b8 Recovering log #101
+2025/08/16-21:52:35.530 10b8 Reusing old log C:\Users\NOz\Desktop\integracenter-bot\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000101.log 
+2025/08/16-21:52:39.284 10b8 Level-0 table #107: started
+2025/08/16-21:52:39.300 10b8 Level-0 table #107: 990951 bytes OK
+2025/08/16-21:52:39.302 10b8 Delete type=0 #101
+2025/08/16-21:52:39.302 10b8 Manual compaction at level-0 from '\x00 \x00\x00\x00' @ 72057594037927935 : 1 .. '\x00!\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/08/16-21:52:41.269 10b8 Compacting 1@1 + 2@2 files
+2025/08/16-21:52:41.350 10b8 Generated table #108@1: 62847 keys, 2306460 bytes
+2025/08/16-21:52:41.409 10b8 Generated table #109@1: 32114 keys, 2042426 bytes
+2025/08/16-21:52:41.409 10b8 Compacted 1@1 + 2@2 files => 4348886 bytes
+2025/08/16-21:52:41.410 10b8 compacted to: files[ 0 0 2 0 0 0 0 ]
+2025/08/16-21:52:41.410 10b8 Delete type=2 #103
+2025/08/16-21:52:41.410 10b8 Delete type=2 #104
+2025/08/16-21:52:41.410 10b8 Delete type=2 #107
